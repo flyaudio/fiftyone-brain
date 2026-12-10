@@ -223,7 +223,7 @@ def values(results, path_or_expr):
 
 def visualize(
     results,
-    labels=None,
+    labels=None, #指定 "用哪个字段的值给散点着色"
     sizes=None,
     classes=None,
     backend="plotly",
